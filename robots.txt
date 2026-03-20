@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yizhexie.github.io/From-Spark-to-Fire-Page/sitemap.xml

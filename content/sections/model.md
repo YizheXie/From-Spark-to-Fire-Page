@@ -1,0 +1,3 @@
+We model error cascades as the spread of one atomic falsehood through a directed multi-agent communication graph. Instead of treating mistakes as isolated outputs, it tracks whether an incorrect claim is adopted and reused by downstream agents, then measures how that local error grows into system-level false consensus across rounds.
+
+The model separates three factors: the current error state of each agent, the graph structure that determines who can influence whom, and the balance between downstream reuse and correction. This makes the propagation process observable at the system level and gives a compact way to describe when a small seeded error is likely to fade out or keep amplifying.

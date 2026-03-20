@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>From Spark to Fire: Modeling and Mitigating Error Cascades in LLM-Based Multi-Agent Collaboration</title>
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta
+      name="description"
+      content="Project page for From Spark to Fire, a study of false consensus, propagation dynamics, and message-layer governance in LLM-based multi-agent collaboration."
+    >
+    <meta
+      name="keywords"
+      content="LLM-based multi-agent systems, false consensus, error cascades, error propagation, message-layer governance, faithfulness, factuality, agent safety, rollback, multi-agent reliability"
+    >
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="From Spark to Fire: Modeling and Mitigating Error Cascades in LLM-Based Multi-Agent Collaboration">
+    <meta property="og:description" content="Project page for From Spark to Fire, a study of false consensus, propagation dynamics, and message-layer governance in LLM-based multi-agent collaboration.">
+    <meta property="og:image" content="content/media/over.jpg">
+    <meta property="og:image:alt" content="Overview of internal vulnerabilities, propagation dynamics, and the genealogy-based governance layer for error cascades in LLM-based multi-agent collaboration.">
+    <meta property="article:tag" content="LLM-based multi-agent systems">
+    <meta property="article:tag" content="false consensus">
+    <meta property="article:tag" content="error cascades">
+    <meta property="article:tag" content="message-layer governance">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="From Spark to Fire: Modeling and Mitigating Error Cascades in LLM-Based Multi-Agent Collaboration">
+    <meta name="twitter:description" content="Project page for From Spark to Fire, a study of false consensus, propagation dynamics, and message-layer governance in LLM-based multi-agent collaboration.">
+    <meta name="twitter:image" content="content/media/over.jpg">
+
+    <meta name="citation_title" content="From Spark to Fire: Modeling and Mitigating Error Cascades in LLM-Based Multi-Agent Collaboration">
+    <meta name="citation_author" content="Yizhe Xie">
+    <meta name="citation_author" content="Congcong Zhu">
+    <meta name="citation_author" content="Xinyue Zhang">
+    <meta name="citation_author" content="Tianqing Zhu">
+    <meta name="citation_author" content="Dayong Ye">
+    <meta name="citation_author" content="Minfeng Qi">
+    <meta name="citation_author" content="Huajie Chen">
+    <meta name="citation_author" content="Wanlei Zhou">
+    <meta name="citation_publication_date" content="2026/03/04">
+    <meta name="citation_online_date" content="2026/03/04">
+    <meta name="citation_journal_title" content="arXiv preprint arXiv:2603.04474">
+    <meta name="citation_doi" content="10.48550/arXiv.2603.04474">
+    <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2603.04474">
+
+    <script type="application/ld+json" id="structured-data">
+      {
+        "@context": "https://schema.org",
+        "@type": "ScholarlyArticle",
+        "headline": "From Spark to Fire: Modeling and Mitigating Error Cascades in LLM-Based Multi-Agent Collaboration",
+        "name": "From Spark to Fire: Modeling and Mitigating Error Cascades in LLM-Based Multi-Agent Collaboration",
+        "description": "Project page for From Spark to Fire, a study of false consensus, propagation dynamics, and message-layer governance in LLM-based multi-agent collaboration.",
+        "datePublished": "2026-03-04",
+        "dateModified": "2026-03-04",
+        "keywords": "LLM-based multi-agent systems, false consensus, error cascades, error propagation, message-layer governance, faithfulness, factuality, agent safety, rollback, multi-agent reliability",
+        "identifier": "https://doi.org/10.48550/arXiv.2603.04474",
+        "sameAs": [
+          "https://arxiv.org/abs/2603.04474",
+          "https://arxiv.org/pdf/2603.04474",
+          "https://anonymous.4open.science/r/From-spark-to-fire-6E0C/"
+        ],
+        "image": "content/media/over.jpg",
+        "author": [
+          { "@type": "Person", "name": "Yizhe Xie" },
+          { "@type": "Person", "name": "Congcong Zhu" },
+          { "@type": "Person", "name": "Xinyue Zhang" },
+          { "@type": "Person", "name": "Tianqing Zhu" },
+          { "@type": "Person", "name": "Dayong Ye" },
+          { "@type": "Person", "name": "Minfeng Qi" },
+          { "@type": "Person", "name": "Huajie Chen" },
+          { "@type": "Person", "name": "Wanlei Zhou" }
+        ]
+      }
+    </script>
+    <script>
+      (() => {
+        const version = Date.now().toString()
+        const showLoaderError = (message) => {
+          window.addEventListener(
+            "DOMContentLoaded",
+            () => {
+              const status = document.getElementById("status-banner")
+              if (status) {
+                status.hidden = false
+                status.textContent = message
+              }
+            },
+            { once: true }
+          )
+        }
+
+        const style = document.createElement("link")
+        style.rel = "stylesheet"
+        style.href = `assets/styles.css?v=${version}`
+        document.head.appendChild(style)
+
+        const katexStyle = document.createElement("link")
+        katexStyle.rel = "stylesheet"
+        katexStyle.href = `assets/vendor/katex/katex.min.css?v=${version}`
+        document.head.appendChild(katexStyle)
+
+        const loadApp = () => {
+          const appScript = document.createElement("script")
+          appScript.src = `assets/app.js?v=${version}`
+          appScript.onerror = () => showLoaderError("Could not load assets/app.js.")
+          document.head.appendChild(appScript)
+        }
+
+        const markedScript = document.createElement("script")
+        markedScript.src = `assets/vendor/marked.min.js?v=${version}`
+        markedScript.onload = () => {
+          const katexScript = document.createElement("script")
+          katexScript.src = `assets/vendor/katex/katex.min.js?v=${version}`
+          katexScript.onload = loadApp
+          katexScript.onerror = loadApp
+          document.head.appendChild(katexScript)
+        }
+        markedScript.onerror = () => showLoaderError("Could not load assets/vendor/marked.min.js.")
+        document.head.appendChild(markedScript)
+      })()
+    </script>
+  </head>
+  <body class="page-shell is-loading">
+    <div class="page-backdrop" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-mark" href="#top">From Spark to Fire</a>
+        <nav class="site-nav" id="site-nav" aria-label="Section navigation"></nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <div class="container">
+        <div class="status-banner" id="status-banner" role="status" aria-live="polite">
+          Loading project page content...
+        </div>
+      </div>
+      <section class="seo-fallback" aria-label="Paper summary">
+        <div class="container">
+          <article class="seo-fallback__card" itemscope itemtype="https://schema.org/ScholarlyArticle">
+            <p class="seo-fallback__eyebrow">Project Page</p>
+            <h1 class="seo-fallback__title" itemprop="headline">
+              From Spark to Fire: Modeling and Mitigating Error Cascades in LLM-Based Multi-Agent Collaboration
+            </h1>
+            <p class="seo-fallback__authors">
+              Yizhe Xie, Congcong Zhu, Xinyue Zhang, Tianqing Zhu, Dayong Ye, Minfeng Qi, Huajie Chen, Wanlei Zhou
+            </p>
+            <p class="seo-fallback__affiliations">
+              Faculty of Data Science, City University of Macau<br>
+              Minzu University of China
+            </p>
+            <div class="seo-fallback__links">
+              <a href="https://arxiv.org/pdf/2603.04474" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://arxiv.org/abs/2603.04474" target="_blank" rel="noreferrer">arXiv</a>
+              <a href="https://anonymous.4open.science/r/From-spark-to-fire-6E0C/" target="_blank" rel="noreferrer">Code</a>
+            </div>
+            <div class="seo-fallback__abstract">
+              <h2>Abstract</h2>
+              <p itemprop="description">
+                Large Language Model-based Multi-Agent Systems (LLM-MAS) are increasingly applied to complex collaborative scenarios. However, their collaborative mechanisms may cause minor inaccuracies to gradually solidify into system-level false consensus through iteration. Such risks are difficult to trace since errors can propagate and amplify through message dependencies. Existing protections often rely on single-agent validation or require modifications to the collaboration architecture, which can weaken effective information flow and may not align with natural collaboration processes in real tasks. To address this, we propose a propagation dynamics model tailored for LLM-MAS that abstracts collaboration as a directed dependency graph and provides an early-stage risk criterion to characterize amplification risk. Through experiments on six mainstream frameworks, we identify three vulnerability classes: cascade amplification, topological fragility around hub-sensitive roles, and consensus inertia. We further instantiate an attack where injecting just a single atomic error seed leads to widespread failure. In response, we introduce a genealogy-graph-based governance layer, implemented as a message-layer plugin, that suppresses both endogenous and exogenous error amplification without altering the collaboration architecture. Experiments show that this approach raises the defense success rate from a baseline of 0.32 to over 0.89 and significantly mitigates the cascading spread of minor errors.
+              </p>
+              <p class="seo-fallback__keywords"><strong>Keywords:</strong> LLM-based multi-agent systems, false consensus, error cascades, error propagation, message-layer governance, faithfulness, factuality, rollback, and multi-agent reliability.</p>
+            </div>
+            <div class="seo-fallback__summary">
+              <p><strong>Contributions.</strong> The paper formalizes false consensus as a system-level propagation risk, identifies three endogenous vulnerability classes, studies directed consensus corruption through minimal seed injection, and introduces a lineage-graph-based governance mechanism for message-path intervention.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <div id="app"></div>
+    </main>
+
+    <noscript>
+      <div class="container">
+        <section class="noscript-panel">
+          JavaScript is required because this template loads JSON, Markdown, and BibTeX files in
+          the browser.
+        </section>
+      </div>
+    </noscript>
+  </body>
+</html>

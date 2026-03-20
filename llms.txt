@@ -1,0 +1,18 @@
+# From Spark to Fire: Modeling and Mitigating Error Cascades in LLM-Based Multi-Agent Collaboration
+
+Project page for a paper on false consensus, error propagation, and message-layer governance in LLM-based multi-agent collaboration.
+
+Keywords: LLM-based multi-agent systems; false consensus; error cascades; error propagation; message-layer governance; faithfulness; factuality; rollback; multi-agent reliability.
+
+Main contributions:
+- We characterize error propagation and the subsequent formation of false consensus within LLM-MAS as a system-level security risk. To quantify this risk, we propose a process-oriented propagation abstraction with unified state variables and coverage metrics, enabling the transition from local deviations to collective consensus to be tracked at the system level.
+- We identify three categories of endogenous vulnerabilities through a systematic analysis of mainstream LLM-MAS frameworks and diverse topologies: cascade amplification of minor errors, topological fragility, and consensus inertia during multi-round collaboration.
+- We instantiate a directed consensus corruption strategy that follows the proposed propagation mechanism. The results show that attackers can exploit confirmation and context reuse in collaborative workflows to spread errors by injecting only a minimal number of seeds at limited cost, substantially increasing the probability of convergence to a targeted false consensus.
+- We introduce a lineage-graph-based governance mechanism for the detection and intervention of information flow. The method tracks propagation paths and intervenes on demand to suppress error diffusion and the solidification of consensus while preserving information integrity, and we evaluate the trade-off between safety gains and overhead costs.
+
+Resources:
+- Project page: https://yizhexie.github.io/From-Spark-to-Fire-Page/
+- PDF: https://arxiv.org/pdf/2603.04474
+- arXiv: https://arxiv.org/abs/2603.04474
+- Code: https://anonymous.4open.science/r/From-spark-to-fire-6E0C/
+- BibTeX: https://yizhexie.github.io/From-Spark-to-Fire-Page/content/paper.bib
