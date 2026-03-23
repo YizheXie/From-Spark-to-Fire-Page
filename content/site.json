@@ -187,8 +187,7 @@
   ],
   "bibtexPath": "content/paper.bib",
   "footer": {
-    "label": "If you find this work useful, please cite the paper.",
-    "href": "#bibtex",
+    "label": "The page was built with [Academic Project Page Template](https://github.com/YizheXie/Academic-Project-Page-Template).",
     "note": ""
   },
   "contact": null

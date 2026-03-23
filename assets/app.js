@@ -489,7 +489,7 @@ function renderFooter(contact) {
     contact.href && contact.label
       ? `<p><a class="template-link" href="${escapeAttribute(contact.href)}">${escapeHtml(contact.label)}</a></p>`
       : contact.label
-        ? `<p>${escapeHtml(contact.label)}</p>`
+        ? `<p>${renderInlineMarkdown(contact.label, { linkClass: "template-link" })}</p>`
         : ""
 
   return `
@@ -497,7 +497,11 @@ function renderFooter(contact) {
       <div class="container">
         <div class="footer-card">
           ${mainLine}
-          ${contact.note ? `<p class="footer-card__note">${escapeHtml(contact.note)}</p>` : ""}
+          ${
+            contact.note
+              ? `<p class="footer-card__note">${renderInlineMarkdown(contact.note, { linkClass: "template-link" })}</p>`
+              : ""
+          }
         </div>
       </div>
     </footer>
@@ -669,6 +673,31 @@ function renderMarkdown(markdown) {
   const { text, tokens } = extractMathTokens(markdown)
   const html = window.marked.parse(text)
   return restoreMathTokens(html, tokens)
+}
+
+function renderInlineMarkdown(markdown, options = {}) {
+  const { text, tokens } = extractMathTokens(markdown || "")
+  const rendered =
+    typeof window.marked.parseInline === "function"
+      ? window.marked.parseInline(text)
+      : window.marked.parse(text).trim().replace(/^<p>|<\/p>$/g, "")
+
+  return decorateRenderedLinks(restoreMathTokens(rendered, tokens), options.linkClass)
+}
+
+function decorateRenderedLinks(html, linkClass) {
+  if (!html || !linkClass) {
+    return html
+  }
+
+  const wrapper = document.createElement("div")
+  wrapper.innerHTML = html
+
+  wrapper.querySelectorAll("a").forEach((link) => {
+    link.classList.add(linkClass)
+  })
+
+  return wrapper.innerHTML
 }
 
 function extractMathTokens(markdown) {
